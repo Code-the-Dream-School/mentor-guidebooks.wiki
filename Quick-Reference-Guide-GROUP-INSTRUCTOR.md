@@ -35,7 +35,7 @@ Please avoid canceling mentor sessions – this creates instability for students
 another mentor will substitute for you that week. If you have to cancel or reschedule your
 mentor session, please message students in #[class name]-announcements channel and
 update the mentor sessions spreadsheet.
-# Teaching Tips for Group Mentors
+## Teaching Tips for Group Mentors
 Some teaching strategies to use in your sessions are:
 1. **Wait time**. Research shows that students need 5 to 15 seconds to (a) formulate
 questions when asked if they have any questions or (b) respond to your question. This
