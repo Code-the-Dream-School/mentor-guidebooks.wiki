@@ -1,9 +1,9 @@
 ![Code the Dream Logo](https://github.com/Code-the-Dream-School/mentor-guidebooks/blob/3112f825d26285a0bd8fd9c3c6de4aa12782e476/CTD_Logo_Primary%20(1).png)
 
-## How do I get set up?
+### How do I get set up?
 1. Choose a day and time for your weekly group session. The time will be listed on the
 schedule posted by the CILs each week.
-## What should I be doing each week?
+### What should I be doing each week?
 1. Your goal is to **host at least one group session each week**. You can expect about 5-7
 students at each session. See below for a sample group session outline and tips for
 mentoring.
@@ -11,7 +11,7 @@ mentoring.
 # Group Sessions
 Check out CTD’s [norms for communicating with students](https://docs.google.com/document/d/e/2PACX-1vQIipbHD9o5p6p1H6DDrrKX1mbtU0D7vDZF059L-UdFOvozu2k3E1OjQ1_MCuUSLbrtuZ4ofzNcRUpk/pub), and reach out to Reid if you ever
 have an interaction with a student that makes you feel uncomfortable.
-## Sample Mentor Session Outline
+### Sample Mentor Session Outline
 1. **Welcome students to the session and take attendance.** You may want to ask an
 icebreaker question to get students talking. Building trust and creating an environment
 where students feel comfortable is essential to learning. Make sure you have heard from
