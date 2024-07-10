@@ -1,4 +1,4 @@
-![Code the Dream Logo](https://github.com/Code-the-Dream-School/mentor-guidebooks/blob/1d13a8e931cfd78a152a8d4565ec7254fc6907ac/CTD_Logo_Primary%20(1).png)
+![Code the Dream Logo](https://github.com/Code-the-Dream-School/mentor-guidebooks/blob/85a3b71bd50e768fad90f1fc7b981b5a9aa6e499/CTD_Logo_Primary%20(3).png)
 
 ### How do I get set up?
 1. Choose a day and time for your weekly group session. The time will be listed on the
